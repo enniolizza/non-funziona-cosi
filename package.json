@@ -11,7 +11,7 @@
     "test:browser": "node tests/browser-smoke.cjs"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.8",
+    "@11ty/eleventy": "3.2.0",
     "playwright": "1.65.1"
   }
 }
